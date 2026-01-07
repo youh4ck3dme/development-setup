@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spustenie Projektov - Kompletný návod na spúšťanie projektov v rôznych technológiách">
+    <meta name="theme-color" content="#6366f1">
+    <title>🚀 Spustenie Projektov</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Spustenie Projektov</h1>
+            <p class="subtitle">Kompletný návod na spúšťanie projektov</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Hľadať technológiu alebo príkaz...">
+            </div>
+        </header>
+
+        <div class="categories">
+            <button class="category-btn active" data-category="all">Všetko</button>
+            <button class="category-btn" data-category="nodejs">Node.js</button>
+            <button class="category-btn" data-category="php">PHP</button>
+            <button class="category-btn" data-category="python">Python</button>
+            <button class="category-btn" data-category="java">Java</button>
+            <button class="category-btn" data-category="other">Ostatné</button>
+            <button class="category-btn" data-category="database">Databázy</button>
+        </div>
+
+        <div class="content" id="content">
+            <!-- Obsah sa načíta cez JavaScript -->
+        </div>
+    </div>
+
+    <div class="offline-message" id="offlineMessage">
+        ⚠️ Offline režim - niektoré funkcie môžu byť obmedzené
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
